@@ -1,2 +1,2 @@
-Greeting: Hi from main
+Greeting: Hello from feat and main
 Version: 1.0
