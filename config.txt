@@ -1,2 +1,2 @@
-Greeting: Hello
+Greeting: Hi from main
 Version: 1.0
