@@ -1,2 +1,3 @@
 Greeting: Hello from feat and main
 Version: 1.0
+Feature: enabled
